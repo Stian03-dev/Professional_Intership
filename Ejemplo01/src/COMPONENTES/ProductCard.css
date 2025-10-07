@@ -1,0 +1,70 @@
+/* 🎨 Contenedor general para centrar la tarjeta */
+#card-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 0;
+  background-color: #f2f4f7; /* Fondo suave tipo Facebook */
+}
+
+/* 🧱 Tarjeta principal */
+.product-card {
+  background-color: #ffffff;
+  border: 1px solid #d8dee9;
+  border-radius: 16px;
+  width: 320px;
+  text-align: center;
+  padding: 20px;
+  box-shadow: 0px 8px 18px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* ✨ Efecto al pasar el cursor */
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* 🖼️ Imagen del producto */
+.product-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  border: 2px solid #e0e0e0;
+}
+
+/* 🏷️ Título */
+.product-title {
+  color: #1a2b49; /* Azul oscuro elegante */
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+/* 📄 Descripción */
+.product-description {
+  color: #4a5568;
+  font-size: 0.95rem;
+  margin-bottom: 16px;
+  line-height: 1.5;
+}
+
+/* 💰 Botón */
+.product-button {
+  background-color: #1877f2; /* Azul tipo Facebook */
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* 🖱️ Efecto hover del botón */
+.product-button:hover {
+  background-color: #165dc4;
+  transform: scale(1.05);
+}
