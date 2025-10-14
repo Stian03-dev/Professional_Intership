@@ -1,0 +1,157 @@
+/* ==================================== */
+/* 01. ESTILOS BASE DEL HEADER */
+/* ID/Class Name: .main-header */
+/* ==================================== */
+
+.main-header {
+    background-color: #1e1e1e; /* Fondo oscuro (cine) */
+    color: #ffffff; /* Texto claro por defecto */
+    padding: 15px 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    position: sticky; /* Fija el header en la parte superior */
+    top: 0;
+    z-index: 1000; /* Asegura que esté por encima de otros contenidos */
+    font-family: sans-serif;
+}
+
+/* Distribución principal del Header */
+.header-top,
+.header-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px; /* Espacio entre la barra superior e inferior */
+}
+
+/* ==================================== */
+/* 02. LOGO */
+/* ID/Class Name: .logo / .logo-img */
+/* ==================================== */
+
+.logo-img {
+    height: 50px; /* Tamaño del logo */
+    width: auto;
+    border-radius: 8px; /* Borde ligeramente redondeado */
+}
+
+/* ==================================== */
+/* 03. BARRA DE NAVEGACIÓN (NAVBAR) */
+/* ID/Class Name: .nav-bar / .nav-link */
+/* ==================================== */
+
+.nav-list {
+    list-style: none; /* Quita los puntos de la lista */
+    display: flex;
+    gap: 25px;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-link {
+    color: #ffffff;
+    text-decoration: none; /* Quita el subrayado */
+    font-weight: bold;
+    font-size: 1rem;
+    padding: 5px 0;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #ff9800; /* Color naranja/ámbar al pasar el mouse (temática cine) */
+}
+
+/* ==================================== */
+/* 04. BARRA DE BÚSQUEDA (SEARCHBAR) */
+/* ID/Class Name: .search-bar / .search-button */
+/* ==================================== */
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    width: 400px; /* Ancho moderado para la barra */
+    background-color: #333333;
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+.search-input {
+    flex-grow: 1;
+    border: none;
+    padding: 10px 15px;
+    background: transparent;
+    color: #ffffff;
+    outline: none; /* Quita el borde de enfoque por defecto */
+}
+
+.search-input::placeholder {
+    color: #aaaaaa;
+}
+
+.search-button {
+    background-color: #ff9800;
+    color: #1e1e1e;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.search-button:hover {
+    background-color: #f57c00;
+}
+
+/* ==================================== */
+/* 05. TOGGLE MODO OSCURO */
+/* ID/Class Name: .dark-mode-toggle */
+/* ==================================== */
+
+.dark-mode-toggle {
+    background-color: #555555;
+    color: #ffffff;
+    border: 1px solid #777777;
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.dark-mode-toggle:hover {
+    background-color: #777777;
+}
+
+/* ==================================== */
+/* 06. ESTILOS DE MODO OSCURO (APLICADO AL BODY) */
+/* Se activa cuando DarkModeToggle añade la clase .dark-mode al <body> */
+/* ==================================== */
+
+body.dark-mode {
+    background-color: #0d0d0d;
+    color: #e0e0e0;
+}
+
+body.dark-mode .main-header {
+    background-color: #000000;
+    box-shadow: 0 4px 15px rgba(255, 255, 255, 0.1);
+}
+
+body.dark-mode .nav-link:hover {
+    color: #ffcc80; /* Tono más claro para el modo oscuro */
+}
+
+body.dark-mode .search-bar {
+    background-color: #222222;
+}
+
+body.dark-mode .search-input {
+    color: #e0e0e0;
+}
+
+body.dark-mode .dark-mode-toggle {
+    background-color: #333333;
+    border-color: #555555;
+}
+
+/* Asegúrate de añadir también estilos para los componentes Body y Footer
+   si quieres que el modo oscuro se aplique a toda la página. */

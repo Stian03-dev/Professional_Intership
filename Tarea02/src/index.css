@@ -1,0 +1,54 @@
+/* ==== RESET Y VARIABLES GLOBALES ==== */
+
+/* Quita márgenes y paddings por defecto */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 🎨 Modo claro */
+:root {
+  --bg: #f5f5f5;          /* Fondo claro */
+  --text: #1a1a1a;        /* Texto oscuro */
+  --primary: #1e88e5;     /* Azul principal */
+  --secondary: #ff9800;   /* Naranja vibrante */
+  --border: #ccc;         /* Bordes suaves */
+}
+
+/* 🌙 Modo oscuro elegante */
+body.dark {
+  --bg: #0f0f14;          /* Fondo principal bien oscuro */
+  --text: #e0e0e0;        /* Texto claro suave */
+  --primary: #64b5f6;     /* Azul más suave y moderno */
+  --secondary: #ffb74d;   /* Naranja pastel */
+  --border: #2a2a36;      /* Bordes oscuros */
+}
+
+/* Estilos base del body */
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  min-height: 100vh;
+  padding-bottom: 60px; /* espacio para footer fijo */
+}
+
+/* Enlaces */
+a {
+  color: var(--primary);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Contenedor general */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
